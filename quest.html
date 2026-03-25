@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forgiveness Quest: 9 Missions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="quest-style.css">
+</head>
+<body>
+    <audio id="bg-music" loop>
+        <source src="Sempurna.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <aside class="side-nav" id="side-nav">
+        <div class="nav-header">
+            <span class="nav-logo">💝</span>
+            <h3>Menu</h3>
+        </div>
+        <ul>
+            <li><a href="index.html"><span class="nav-icon">🏠</span> Home</a></li>
+            <li><a href="quest.html"><span class="nav-icon">⚔️</span> Quest</a></li>
+            <li><a href="letter.html"><span class="nav-icon">💌</span> Letter</a></li>
+        </ul>
+        <button id="logout-btn" class="logout-btn">
+            <span class="nav-icon">🚪</span> Logout
+        </button>
+    </aside>
+
+    <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="quest-wrapper">
+        <div class="progress-section">
+            <div class="progress-header">
+                <h3 id="mission-count">Mission: 1 of 9</h3>
+                <span class="progress-badge" id="progress-percent">11%</span>
+            </div>
+            <div class="bar-container">
+                <div id="bar-fill"></div>
+            </div>
+        </div>
+
+        <div id="quest-box" class="glass-card"></div>
+    </div>
+
+    <script src="quest-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Forgiveness Quest: Nafeeza Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <div id="loading-screen">
+        <div class="loading-wrapper">
+            <div class="loading-icon">
+                <span class="loading-heart">💗</span>
+            </div>
+            <h2 class="loading-title">Preparing Something Special...</h2>
+            <div class="progress-container">
+                <div class="progress-fill"></div>
+            </div>
+            <span class="progress-text">Loading Love... 0%</span>
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <aside class="side-nav" id="side-nav">
+        <div class="nav-header">
+            <span class="nav-logo">💝</span>
+            <h3>Menu</h3>
+        </div>
+        <ul>
+            <li><a href="index.html"><span class="nav-icon">🏠</span> Home</a></li>
+            <li><a href="quest.html"><span class="nav-icon">⚔️</span> Quest</a></li>
+            <li><a href="letter.html"><span class="nav-icon">💌</span> Letter</a></li>
+        </ul>
+        <button id="logout-btn" class="logout-btn">
+            <span class="nav-icon">🚪</span> Logout
+        </button>
+    </aside>
+
+    <!-- Mobile Nav Toggle -->
+    <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+    </button>
+
+    <main id="main-content" style="display:none;">
+        <div class="auth-container" id="auth-container">
+            <div class="glass-card fade-in">
+                <div class="card-header">
+                    <div class="avatar-ring">
+                        <img src="https://media.tenor.com/2m_N6_U6J70AAAAi/mocha-bear.gif" alt="Cute Bear" class="auth-gif">
+                    </div>
+                    <h2 class="gradient-text">Verification Required</h2>
+                    <p class="card-subtitle">May I Ask, Who Are...You?</p>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <input type="text" id="auth-input" placeholder="Write your name here, mi lady..." autocomplete="off">
+                        <span class="input-icon">✨</span>
+                    </div>
+                    <button id="auth-btn" class="btn-primary">
+                        <span>Continue</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p id="error-msg" class="hidden error-text">Oops! Wrong name, try again mi lady! 💕</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="home-page" class="hidden">
+            <div class="glass-card fade-in">
+                <div class="card-header">
+                    <div class="welcome-icon">💖</div>
+                    <h1 class="gradient-text">Hey There, Mi Lady! ✨</h1>
+                    <p class="card-subtitle">Welcome to your special journey! 🌸</p>
+                    <p class="card-description">You've finally arrived here, yeah? Do you want to continue?</p>
+                    <button id="continue-btn" class="btn-primary btn-lg">
+                        <span>Yes, Let's Continue! 💖</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message from Altair</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="letter-style.css">
+</head>
+<body>
+    <audio id="bg-music" loop>
+        <source src="Sempurna.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <div class="letter-wrapper">
+        <div id="envelope" class="envelope-wrapper" onclick="openLetter()">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="heart">❤️</div>
+            </div>
+            <p class="click-hint">Click the heart to open, Mi Lady...</p>
+        </div>
+
+        <div id="letter-card" class="glass-card hidden">
+            <div class="letter-photo-frame">
+                <img src="Nafeeza.jpeg" class="letter-gif" alt="Nafeeza">
+            </div>
+            <h2 class="gradient-text letter-heading">To My Nafeeza... ✨</h2>
+
+            <div id="typewriter-text" class="letter-text"></div>
+
+            <div id="final-action" class="hidden">
+                <p class="card-subtitle" style="text-align:center; margin-bottom:15px;">Sempurna, kan?</p>
+                <button class="btn-wa" onclick="sendWa()">I Forgive You! ❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="letter-script.js"></script>
+</body>
+</html>
